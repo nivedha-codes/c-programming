@@ -1,0 +1,7 @@
+# Compiled C files
+*.exe
+*.o
+
+# Build folders
+build/
+
